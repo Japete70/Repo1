@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_prueba_altura_cm",
+  "source_file": "Prueba.sas",
+  "source_blob_sha": "e3289c30b54cf4e61f9ad02877c990cc36402c40",
+  "source_commit": "df6d66d92ff488011569d874fe4057d8922987be",
+  "notes": "Adds alturacm (height in cm) to sashelp.class, prints and summarizes it; run unmodified."
+}

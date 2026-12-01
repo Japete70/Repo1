@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_create_emps_data",
+  "source_file": "51_create_emps_data.sas",
+  "source_blob_sha": "40f58f992b624328138337a0fb582e04cf0522b4",
+  "source_commit": "df6d66d92ff488011569d874fe4057d8922987be",
+  "notes": "Builds WORK.EMPS from inline datalines; run unmodified, autoexec caps input at 100 rows."
+}

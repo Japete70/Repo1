@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T06:41:37.838344Z",
+  "_captured_run_id": "r_411b74b6115946b39302e5afc7d4b988",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.EMPS has 100 observations and 14 variables.",
+    "NOTE: Processing inline DATALINES (1049 lines)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

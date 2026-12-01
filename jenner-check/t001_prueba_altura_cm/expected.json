@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T06:41:37.837341Z",
+  "_captured_run_id": "r_e6cd4fcd5a104adca30ca0d1ebb224cd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.MYCLASS has 19 observations and 6 variables.",
+    "NOTE: PROC PRINT completed: 19 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

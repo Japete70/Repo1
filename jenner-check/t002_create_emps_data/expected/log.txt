@@ -1,0 +1,60 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data EMPS;
+4          LENGTH Company  $30
+5                 Department  $40
+6                 BirthDate  8
+7                 Country  $2
+8                 Gender  $1
+9                 HireDate  8
+10                EmployeeID  8
+11                Name  $40
+12                TermDate  8
+13                JobTitle  $25
+14                ManagerID  8
+15                OrgGroup  $40
+16                Salary  8
+17                Section  $40 ;
+18         LABEL  Company= 'Company'
+19                Department= 'Department'
+20                BirthDate= 'Employee Birth Date'
+21                Country= 'Employee Country'
+22                Gender= 'Employee Gender'
+23                HireDate= 'Employee Hire Date'
+24                EmployeeID= 'Employee ID'
+25                Name= 'Employee Name'
+26                TermDate= 'Employee Termination Date'
+27                JobTitle= 'Job Title'
+28                ManagerID= 'Manager ID'
+29                OrgGroup= 'Group'
+30                Salary= 'Annual Salary'
+31                Section= 'Section';
+32         FORMAT BirthDate  DATE9.
+33         /*       Country  $CTRYFMT.  */
+34         /*       Gender  $GENFMT.  */
+35                HireDate  DATE9.
+36                EmployeeID  12.
+37                ManagerID 12.
+38                TermDate  DATE9.
+39                Salary  DOLLAR13. ;
+40           infile datalines delimiter=',' dsd;
+41           input  EmployeeID Country $
+42                  Company $ Department $
+43                  Section OrgGroup $ JobTitle
+44                  Name $ Gender $
+45                  Salary BirthDate
+46                  HireDate TermDate
+47                  ManagerID;
+48         return;
+49         datalines;
+1099       ;
+1100       run;
+NOTE: DATA WORK.EMPS
+
+NOTE: Processing inline DATALINES (1049 lines)
+
+NOTE: The data set WORK.EMPS has 100 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
